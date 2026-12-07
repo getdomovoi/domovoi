@@ -64,6 +64,6 @@
     "typescript": "catalog:",
     "vite": "catalog:",
     "vitest": "catalog:",
-    "ws": "^8.18.3"
+    "ws": "^8.23.0"
   }
 }
