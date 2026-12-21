@@ -75,7 +75,7 @@
     "@types/ws": "^8.18.1",
     "@vitest/coverage-v8": "catalog:",
     "tsup": "^8.5.0",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "catalog:",
     "vitest": "catalog:"
   },
